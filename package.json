@@ -1,0 +1,11 @@
+{
+  "name": "backform-umrechnen-math",
+  "version": "1.0.0",
+  "description": "Scale baking recipes by pan area or measured volume.",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "sideEffects": false,
+  "license": "MIT",
+  "engines": { "node": ">=24.12.0" },
+  "scripts": { "test": "node --test" }
+}
